@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+*{
+   font-family:  "Cormorant Garamond", Georgia, serif;
+}
+
+.boxes:nth-child(1){
+   transform: translateY(110%);
+}
+
+
